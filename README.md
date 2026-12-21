@@ -2,6 +2,36 @@
 
 用公司名称或官网域名查询采购关键人、邮箱和电话，分析进出口交易，并生成中文 HTML 背调报告。
 
+## 一键安装 · Copy & Install
+
+复制下面任意一段，发给 Codex 或其他有安装权限的 AI 助手。需要登录时，请在浏览器里自行完成 XFINDLY 授权。
+
+**中文**
+
+```text
+请从 https://github.com/861622340/xfindly-mcp-skills 安装 XFINDLY 技能和 MCP。
+按 README 的安装步骤操作，保留已有配置，引导我完成 OAuth 授权。
+分别验证技能和 MCP，不执行付费查询。若无法自动安装，请给出当前平台的手动步骤。
+```
+
+**English**
+
+```text
+Install the XFINDLY skill and MCP server from https://github.com/861622340/xfindly-mcp-skills
+Follow the README, preserve existing settings and guide me through OAuth.
+Verify both components without paid queries. If you cannot install them, show me the manual steps for this platform.
+```
+
+[手动安装技能](#安装和调用-xfindly-技能) · [Muse](#meta-muse) · [ChatGPT](#chatgpt-网页版) · [Grok](#grok-网页版) · [WorkBuddy](#在-workbuddy-中使用)
+
+### AI 助手安装步骤 · Instructions for AI assistants
+
+1. **检查权限 / Check access**　确认当前客户端支持安装技能和配置远程 MCP。只操作当前客户端。没有安装权限时，按下方平台说明引导用户完成缺少的步骤。
+2. **安装技能 / Install skill**　使用客户端的技能安装器导入 [skills/xfindly-company-research](skills/xfindly-company-research/) 整个目录，保留 `SKILL.md`、`references/` 和 `templates/logo.png`。已安装相同版本时跳过。遇到本地修改或版本冲突时，先告知用户并保留原文件。
+3. **配置 MCP / Configure MCP**　按客户端原生格式合并 [connector/mcp.json](connector/mcp.json) 中的 `xfindly-leads`。使用 Streamable HTTP 和 `https://api.51wheatsearch.com/v3/mcp/xfindly`。复用相同连接，避免重复注册。同名地址不同时先确认，不覆盖其他服务。
+4. **授权 / Authorize**　如需 OAuth，请发起客户端登录流程，让用户在浏览器中授权。不要在对话里索取密码或令牌。
+5. **验证 / Verify**　检查客户端能否发现技能、读取附带文件，并列出 MCP 工具。不要查询客户、解锁联系人或写入线索。分别报告技能、连接、授权和工具发现的实际状态。若需重启或新建对话，说明如何继续验证。
+
 ## 安装和调用 XFINDLY 技能
 
 **[下载独立技能 ZIP](https://github.com/861622340/xfindly-mcp-skills/raw/refs/heads/main/downloads/xfindly-company-research-v1.2.10.zip)** · [查看技能原文](skills/xfindly-company-research/SKILL.md) · [打开单文件对话版](downloads/XFINDLY-chat.md) · [下载报告 Logo](skills/xfindly-company-research/templates/logo.png)
