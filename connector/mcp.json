@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "xfindly-leads": {
+      "type": "streamableHttp",
+      "url": "https://api.51wheatsearch.com/v3/mcp/xfindly",
+      "timeout": 30000
+    }
+  }
+}
