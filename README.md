@@ -2,6 +2,30 @@
 
 用公司名称或官网域名查询采购关键人、邮箱和电话，分析进出口交易，并生成中文 HTML 背调报告。
 
+## 安装和调用 XFINDLY 技能
+
+**[下载独立技能 ZIP](https://github.com/861622340/xfindly-mcp-skills/raw/refs/heads/main/downloads/xfindly-company-research-v1.2.10.zip)** · [查看技能原文](skills/xfindly-company-research/SKILL.md) · [打开单文件对话版](downloads/XFINDLY-chat.md) · [下载报告 Logo](skills/xfindly-company-research/templates/logo.png)
+
+完整包包含 SKILL.md、五份参考文档和报告 Logo。技能负责组织背调流程和报告，实时数据需要另行授权下方的 XFINDLY MCP。只分析已有资料时可以跳过连接步骤。
+
+| 平台 | 如何使用技能 |
+| --- | --- |
+| ChatGPT | 打开 **Plugins → Skills → Add → Upload from your computer**，按选择器支持的格式上传独立技能包。如果要求文件夹，先解压并选择整个 `xfindly-company-research`。扫描通过后确认出现在 Installed，再开新对话点名调用。没有 Skills 入口或格式不兼容时用下方对话版。[官方说明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
+| Meta Muse | 在 [Muse](https://muse.ai/) 新对话中附上单文件对话版，或复制其全文，再发送下方示例。这里按当前会话使用，未确认支持永久导入 ZIP。 |
+| Grok 网页版 | 在 [Grok](https://grok.com/) 新对话中附上单文件对话版，再发送下方示例。若无法添加 Markdown 文件，可粘贴全文。 |
+| Grok Build | 解压独立包，将整个技能目录放到项目的 `.cursor/skills/`，确认存在 `.cursor/skills/xfindly-company-research/SKILL.md`。在 Agent 中输入 `/xfindly-company-research` 并补充任务。请在当前环境确认 MCP 可用。[官方说明](https://grok.com/help/customization/skills) |
+| WorkBuddy | 使用下方 WorkBuddy 步骤，导入解压后的完整技能目录。 |
+
+**对话版用法**　打开上面的单文件对话版，在 GitHub 文件页下载原文件。它已合并五份参考文档，按需另附 logo.png。新对话若未保留文件，请重新附上。各平台导入和授权尚未逐一实测。
+
+**先验证技能**　发送下面这段话，检查输出是否包含企业解读、工商数据、联系人数据、海关数据和参展情况。此测试仅检查报告结构。
+
+> 请使用 XFINDLY 技能 xfindly-company-research 或本次附上的 XFINDLY-chat.md，只列出完整报告的五个一级标题，不调用外部工具，不查询客户数据。
+
+**正式背调示例**
+
+> 按 XFINDLY 技能调查 novobp.com，先核对企业主体，再整理采购关键人和近一年进出口情况，生成中文 HTML 背调报告。未连接的数据请标明缺失，付费或写入前先征得我的确认。
+
 ## 在 Muse、ChatGPT 或 Grok 中连接 XFINDLY
 
 三个平台使用同一个远程 MCP 服务。连接后可调用账户获准使用的工具。WorkBuddy 技能包中的报告模板和分析规则不会随连接自动安装。
