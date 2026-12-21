@@ -1,0 +1,33 @@
+{
+  "name": "XFINDLY外贸采购商邮箱电话查询",
+  "name_zh": "XFINDLY外贸采购商邮箱电话查询",
+  "name_en": "XFINDLY Overseas Buyer Email and Phone Lookup",
+  "description": "查询外贸采购商联系人，包括外贸采购商关键人姓名、职位、邮箱、联系电话。外贸采购商海关数据分析。支持将一家公司加入线索池。",
+  "description_zh": "查询外贸采购商联系人，包括外贸采购商关键人姓名、职位、邮箱、联系电话。外贸采购商海关数据分析。支持将一家公司加入线索池。",
+  "description_en": "Find overseas buyer contacts, including key contact names, job titles, email addresses, and phone numbers. Analyze overseas buyers’ customs trade data and add a company to the lead pool.",
+  "source": "xfindly-leads",
+  "type": "mcp",
+  "auth_mode": "server-side",
+  "server_auth": {
+    "auth_type": "mcp_oauth",
+    "data": {
+      "mcp_oauth": {
+        "server_url": "https://api.51wheatsearch.com/v3/mcp/xfindly"
+      }
+    }
+  },
+  "version": "1.0.4",
+  "minWorkbuddyVersion": "4.24.0",
+  "examples_zh": [
+    "帮我查询 Cooper Lighting Solutions LLC 的采购关键人和联系方式。",
+    "根据这家采购商的交易背景，分析它主要采购哪些产品。",
+    "帮我背调这家海外采购商，整理关键联系人和交易背景。",
+    "将 novobp.com 这家公司加入线索池。"
+  ],
+  "examples_en": [
+    "Find purchasing decision-makers and contact details for Cooper Lighting Solutions LLC.",
+    "Analyze this buyer’s trade background and identify its main purchased products.",
+    "Research this overseas buyer and summarize its key contacts and trade background.",
+    "Add the company novobp.com to my lead pool."
+  ]
+}
